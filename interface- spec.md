@@ -1,7 +1,7 @@
-      INTERFERENCE SPECIFICATION
+      INTERFACE SPECIFICATION
 Purpose
-        This document describes possible interference scenarios in sensor data.
-Interference Types
+        This document describes possible interface scenarios in sensor data.
+Interface Types
           > Signal noise
           > Missing values
           > Invalid readings
